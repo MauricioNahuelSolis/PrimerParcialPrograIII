@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff;
+}
+
+nav {
+  background: #4CAF50;
+  color: white;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav input {
+  padding: 5px;
+}
+
+#productos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.card-producto {
+  flex: 1 1 180px;
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+  background: white;
+}
+
+.card-producto img {
+  max-width: 100px;
+  margin: 10px auto;
+  display: block;
+}
+
+.card-producto h3 {
+  margin: 10px 0 5px 0;
+}
+
+.card-producto p {
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+.card-producto button {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+#carrito {
+  list-style: none;
+  padding: 0;
+}
+
+#carrito .bloque-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px;
+  border-bottom: 1px solid #ddd;
+}
+
+#carrito button {
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+#total {
+  text-align: right;
+  font-weight: bold;
+  margin: 10px 20px;
+}
+
+#vaciar {
+  background: red;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  margin: 10px 20px;
+  cursor: pointer;
+}

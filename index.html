@@ -1,13 +1,29 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="css/styles.css">
-    <script defer src="js/main.js"></script>
+  <meta charset="UTF-8">
+  <title>Frutería</title>
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    
+  <!-- NAV -->
+  <nav>
+    <span id="alumno"></span>
+    <input type="text" id="buscar">
+    <span id="contador">Carrito: 0 productos</span>
+  </nav>
+
+  <!-- SECCIÓN PRODUCTOS -->
+  <h2>Nuestras frutas</h2>
+  <div id="productos"></div>
+
+  <!-- SECCIÓN CARRITO -->
+  <h2>Carrito</h2>
+  <ul id="carrito"></ul>
+  <p id="total">Total: $0</p>
+  <button id="vaciar">Vaciar Carrito</button>
+
+  <script src="js/main.js"></script>
 </body>
 </html>
+
